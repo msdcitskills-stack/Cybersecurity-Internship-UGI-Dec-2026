@@ -8,11 +8,4 @@ Regularly updated with new tools and resources
 Getting Started
 To get started with HaxorHandbook, simply clone this repository and refer to the cheat sheets in the cheat_sheets directory. You can also find detailed guides for using the tools effectively in the guides directory.
 
-# Copy it in your machine
-git clone https://github.com/cyberfascinate/haxorhandbook.git
 
-# Contributing
-If you have a cheat sheet or guide that you think would be useful to the HaxorHandbook community, we welcome your contributions! Simply fork this repository, make your changes, and submit a pull request. We also encourage you to open issues for any bugs or suggestions you may have.
-
-# License
-This project is licensed under the MIT License.
